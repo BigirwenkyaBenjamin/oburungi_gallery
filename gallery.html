@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Gallery - OBURUNGIGALLERY</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #111;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #111;
+      font-size: 0.9rem;
+      border-bottom: 1px solid #111;
+    }
+    .gallery-container {
+      columns: 3 250px;
+      column-gap: 18px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .gallery-container img {
+      width: 100%;
+      display: block;
+      margin-bottom: 18px;
+      border-radius: 4px;
+      transition: 1.5s;
+    }
+    .gallery-container img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+    @media (max-width: 700px) {
+      .gallery-container {
+        columns: 2 150px;
+      }
+    }
+    @media (max-width: 450px) {
+      .gallery-container {
+        columns: 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>OBURUNGI</h2>
+    <a href="home.html" class="back-link">Back to Home</a>
+  </header>
+
+  <div class="gallery-container">
+    <img src="IMG-20250601-WA0019.jpg" alt="Photo 1" />
+    <img src="IMG-20221126-WA0050.jpg" alt="Photo 2" />
+    <img src="IMG-20250222-WA0029.jpg" alt="Photo 3" />
+    <img src="IMG-20231228-WA0015.jpg" alt="Photo 4" />
+    <img src="IMG_20221114_125125-01.jpeg" alt="Photo 5" />
+    <img src="IMG_20230116_112053.jpg" alt="Photo 6" />
+    <img src="IMG_1825.jpg" alt="Photo 7" />
+    <img src="20221216155832_IMG_9971-01.jpeg" alt="Photo 8" />
+    <img src="IMG-20250601-WA0019.jpg" alt="Photo 9" />
+    <img src="IMG_20220103_155347-01.jpeg" alt="Photo 10" />
+    <img src="20221217192156_IMG_0013.jpg" alt="Photo 11" />
+    <img src="IMG-20241225-WA0014 (2).jpg" alt="Photo 12" />
+    <img src="IMG_20221013_183554 (1)-01.jpeg" alt="Photo 13" />
+    <img src="IMG_2177 (1)-01.jpeg" alt="Photo 14" />
+    <img src="IMG_1807-01.jpeg" alt="Photo 15" />
+    <img src="bigi3.jpg" alt="bigi"/>
+    <img src="cara.jpg" alt="dog"/>
+    <img src="atamba.jpeg" alt="harp"/>
+    <img src="clouds.jpeg" alt="fluffs"/>
+  </div>
+
+</body>
+</html>
